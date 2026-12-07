@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/morsetranscriber",
+  "branch": "main",
+  "title": "Morse Transcriber",
+  "description": "Python program that translates text to Morse code and Morse code back to text.",
+  "accent": "#e67700",
+  "app": null
+}
